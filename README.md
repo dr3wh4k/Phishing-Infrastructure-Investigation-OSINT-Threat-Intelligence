@@ -453,6 +453,12 @@ This prevents normal right-click interaction.
 
 Campaign/session identifiers observed during the investigation have intentionally been omitted from this public repository.
 
+### Indicator context
+
+- **Landing-page domain.** Correlate matches with the affected user's browsing history and the time of the reported event. The observations describe the infrastructure at the time of the investigation.
+- **CDN hostname and nameservers.** Use these as supporting context when they appear alongside a more specific signal. Shared service infrastructure can also appear in unrelated traffic.
+- **Endpoint paths.** Interpret a path together with its host and surrounding traffic. The offer path is present in the static code and its use in the examined page flow remains unconfirmed.
+
 ---
 
 # 🕒 Timeline
